@@ -1,16 +1,40 @@
-# face_stream_app
+# 📱 face_stream_app
 
-A new Flutter project.
+Flutter app untuk **face recognition streaming** yang terhubung ke backend **FastAPI** (`base_face_recog`).  
+Aplikasi ini menggunakan **camera + provider state management** untuk melakukan:
+- Streaming wajah secara otomatis (setiap beberapa detik).
+- Validasi wajah ke backend.
+- Mendaftarkan wajah baru jika tidak dikenali.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Requirements
 
-A few resources to get you started if this is your first Flutter project:
+Sebelum menjalankan project ini, pastikan sudah ter-install:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- [Flutter 3.x](https://docs.flutter.dev/get-started/install)  
+- [Android Studio](https://developer.android.com/studio) atau [IntelliJ IDEA](https://www.jetbrains.com/idea/)  
+- [Xcode](https://developer.apple.com/xcode/) (opsional untuk iOS)  
+- Android Emulator / iOS Simulator / Perangkat fisik  
+- Backend FastAPI: [base_face_recog](../base_face_recog)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## ⚙️ Setup Backend (FastAPI)
+
+1. Gunakan backend dari repo `base_face_recog`:  
+   [https://github.com/febryanpratama/base_face_recog.git](https://github.com/febryanpratama/base_face_recog.git)
+
+2. Lakukan instalasi sesuai arahan di `README.md` pada repo tersebut.
+
+---
+
+## 📱 Setup Frontend (Flutter)
+
+1. Clone project ini:
+   ```bash
+   git clone https://github.com/username/face_stream_app.git
+   cd face_stream_app
+   flutter pub get
+   flutter run
+   ```
